@@ -157,3 +157,10 @@ $(function () {
 	  }
 	}
   }
+  window.addEventListener("load", function () {
+	setTimeout(function () {
+		if (!location.hash) return;
+		var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+		if (el) el.scrollIntoView();
+	}, 100);
+});
