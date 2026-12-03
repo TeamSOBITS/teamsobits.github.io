@@ -209,14 +209,18 @@
           <div class="project-detail">
             <!-- 画像（1〜3枚）: 枚数に応じて <img> を増減する -->
             <div class="project-images">
-              <img class="project-img" src="./img/research/about/about_guider.png" alt="SOBITS Guider">
+              <img class="project-img" src="./img/research/guider.jpg" alt="SOBITS Guider">
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
-              TODO: SOBITS Guider の詳細文（日本語・400字程度）
+              　Guiderでは、複数のロボットが連携し、建物の入口での案内から受付・注文、配膳までを一貫して行う接客システムの開発を目的としています。各ロボットに役割を分担させ、データベースを介して顧客情報や座席情報、注文状況を共有することで、ロボット間で接客を引き継ぎ、連続したサービスの実現を図ります。また、ロボットは建物内の様々な場所に対応した案内システムを提供し、顧客が快適に利用できる環境を整えます。
+              　案内にはSOBIT PROを用い、顧客との距離に応じて移動速度を調整しながら先導し、深度情報を用いた座席の判断やエレベーターを降りた後の顔認識による本人照合を行います。受付ではSOBIT MINIを用い、Whisperによる音声認識とGeminiによって発話内容を商品名に対応付けています。さらに、InsightFaceによる顔特徴量と注文内容、客席番号をデータベースに登録します。配膳ではSOBIT EDUおよびHSRを用い、未配膳の注文を取得して商品名を発話し、顧客に確認します。
+              　現在、シミュレーション環境での開発・検証に加え、実際の建物での実験やデモを行っています。受付から配膳までの連携を実現しており、今後は飲食店部分のシミュレーション環境の構築と、建物内の様々な場所に対応した案内システムの開発を進め、全工程を通したサービスの実現を考えています。
             </p>
             <p class="project-text langCng" lang="en">
-              TODO: Detailed description of SOBITS Guider (English, about 400 characters)
+              　In Guider, multiple robots collaborate to provide a seamless customer service experience, from guidance at the building entrance to reception, ordering, and serving. Each robot is assigned specific roles, and by sharing customer information, seating details, and order status through a database, the robots can hand off customer service tasks to one another, ensuring continuous service. Additionally, the robots offer guidance systems tailored to various locations within the building, creating a comfortable environment for customers.
+              　For guidance, we use SOBIT PRO to lead customers while adjusting movement speed based on their distance and utilizing depth information for seating decisions and facial recognition for identity verification after exiting elevators. At reception, SOBIT MINI employs Whisper for voice recognition and Gemini to map spoken content to product names. Furthermore, facial features extracted by InsightFace are registered in the database along with order details and seat numbers. For serving, we use SOBIT EDU and HSR to retrieve unserved orders, announce product names, and confirm with customers.
+              　Currently, we are conducting development and verification in simulation environments as well as experiments and demonstrations in actual buildings. We have achieved coordination from reception to serving and plan to build simulation environments for restaurant areas and develop guidance systems for various locations within buildings to realize comprehensive service.
             </p>
             <ul class="project-links">
               <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する
@@ -234,29 +238,30 @@
           <!-- 概要（100字程度） -->
           <div class="summary-content">
             <p class="langCng" lang="ja">
-              　SOBITS @Spaceでは、宇宙飛行士の負担軽減のため、微小重力環境の宇宙ステーションで点検作業や撮影をロボットが自律的に行う研究をしています。私達はJAXAが提供しているシミュレータを用いて日々研究開発を行っています。
+              　SOBITS @Spaceでは、ISS船内ロボットInt-Ball2の自律化に取り組むプロジェクトです。宇宙飛行士の撮影作業の負担軽減を目指し、人追従、障害物回避のための軌道計画、自己位置推定、浮遊物体の姿勢推定と撮影地点探索を開発しています。
             </p>
             <p class="langCng" lang="en">
-              　In SOBITS @Space, we are researching how robots can autonomously perform inspection and photography tasks in the microgravity environment of a space station to reduce the burden on astronauts. We conduct daily research and development using simulators provided by JAXA.
+              　In SOBITS @Space, we are working on the autonomy of the ISS onboard robot Int-Ball2. We aim to reduce the burden of astronauts' photography tasks by developing human tracking, trajectory planning for obstacle avoidance, self-localization, floating object pose estimation, and exploration of shooting locations.
             </p>
           </div>
           <div class="project-detail">
             <!-- 画像（1〜3枚）: 枚数に応じて <img> を増減する -->
             <div class="project-images">
-              <img class="project-img" src="./img/research/about/about_space.png" alt="SOBITS @Space">
+              <img class="project-img" src="./img/research/space.gif" alt="SOBITS @Space">
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
-              TODO: SOBITS @Space の詳細文（日本語・400字程度）
+              　国際宇宙ステーション（ISS）の中を飛び回り、宇宙飛行士の撮影を手伝うロボット「Int-Ball2」。私たちは、このロボットが人のそばを安全に飛べるようにする技術を開発しています。Int-Ball2には距離を測るセンサがないため、カメラの画像から周りまでの距離を推定し、人と壁の両方から適切な距離を保ちながら移動する仕組みを作りました。この成果は学会で発表し、2026年のロボット競技会RoboCup JapanOpen @Space Challengeで優勝しました。開発はJAXAが公開するシミュレータ上で行い、プログラムの一部をGitHubで公開しています。現在は、ドローンで使われている軌道の作り方を応用し、障害物をよけながら、より滑らかで安全に飛ぶための研究を進めています。地上のロボットで培った技術を宇宙へ、宇宙での知見を地上へ活かすことを目指しています。
             </p>
             <p class="project-text langCng" lang="en">
-              TODO: Detailed description of SOBITS @Space (English, about 400 characters)
+              　Int-Ball2 is a robot that flies around the International Space Station (ISS) and helps astronauts take pictures. We are developing technology to enable Int-Ball2 to fly safely near people. Since Int-Ball2 does not have sensors to measure distance, we created a mechanism that estimates the distance to the surroundings from camera images and moves while maintaining an appropriate distance from both people and walls. This achievement was presented at a conference and won the RoboCup JapanOpen @Space Challenge in 2026. The development was conducted on a simulator released by JAXA, and part of the program is available on GitHub. Currently, we are applying trajectory planning techniques used in drones to research smoother and safer flight while avoiding obstacles. Our goal is to bring technologies developed for ground robots into space and apply insights gained in space back to ground applications.
             </p>
             <ul class="project-links">
-              <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する
-              <li class="langCng" lang="ja"><a href="URL" target="_blank" rel="noopener noreferrer">表示名</a></li>
-              <li class="langCng" lang="en"><a href="URL" target="_blank" rel="noopener noreferrer">Label</a></li>
-              -->
+              <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する -->
+              <li class="langCng" lang="ja"><a href="https://github.com/TeamSOBITS/sobits_intball2_gnc" target="_blank" rel="noopener noreferrer">GitHub [TeamSOBITS/sobits_intball2_gnc]</a></li>
+              <li class="langCng" lang="en"><a href="https://github.com/TeamSOBITS/sobits_intball2_gnc" target="_blank" rel="noopener noreferrer">GitHub [TeamSOBITS/sobits_intball2_gnc]</a></li>
+              <li class="langCng" lang="ja"><a href="https://github.com/TeamSOBITS/intball2_common" target="_blank" rel="noopener noreferrer">GitHub [TeamSOBITS/intball2_common]</a></li>
+              <li class="langCng" lang="en"><a href="https://github.com/TeamSOBITS/intball2_common" target="_blank" rel="noopener noreferrer">GitHub [TeamSOBITS/intball2_common]</a></li>
             </ul>
           </div>
 
@@ -267,29 +272,27 @@
           <!-- 概要（100字程度） -->
           <div class="summary-content">
             <p class="langCng" lang="ja">
-              　SOBIT-Xでは、画像と言葉から動作を生成するVLAや行動の結果を予測する世界行動モデル（WAM）を用いて、洗濯物をたたむ・食器を片付けるといった、より高度な家事をこなす移動ロボットの研究を行っています。
+              　SOBIT-Xは、VLAなどのロボット基盤モデルを活用し、家庭内の多様なタスクをこなすサービスロボットの実現を目指すプロジェクトです。データ収集から評価、モデル改良までを一貫して研究しています。
             </p>
             <p class="langCng" lang="en">
-              　SOBIT-X uses VLA (Vision-Language-Action) and WAM (World Action Model) to generate actions from images and text, and to predict the outcomes of actions. The research focuses on developing mobile robots that can perform more advanced household tasks, such as folding laundry and organizing dishes.
+              　SOBIT-X is a project that aims to realize service robots capable of performing various tasks in households by leveraging robot foundation models such as VLA. We conduct comprehensive research from data collection to evaluation and model improvement.
             </p>
           </div>
           <div class="project-detail">
             <!-- 画像（1〜3枚）: 枚数に応じて <img> を増減する -->
             <div class="project-images">
-              <img class="project-img" src="./img/research/about/about_sobit_x.png" alt="SOBIT-X">
+              <img class="project-img" src="./img/research/sobit_x.webp" alt="SOBIT-X">
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
-              TODO: SOBIT-X の詳細文（日本語・400字程度）
+              　言語指示から多様な動作を生成するVLA（Vision-Language-Action）モデルやWAMの登場により、ロボットの汎用性は大きく向上しています。一方で、これらの学習には大量かつ質の高い行動データが必要であり、RoboCup@Homeのように会場での準備時間が限られる環境では大きな課題となります。そこでSOBIT-Xでは、収集データの品質評価と学習済みモデルの推論結果評価を組み合わせたフィードバックループにより、構造の異なる複数のロボットに対応する基盤モデルのパイプライン構築に取り組んでいます。具体的には、テレオペ手法の比較やSim2Realギャップの低減によるデータ収集の効率化、VLMを用いたデータ品質の自動評価やタスク成否の判定、雑多環境での把持性能向上や力覚情報の活用によるモデル改良を進めています。今後は洗濯物畳みや朝食準備など、RoboCupの実タスクへの適用を目指します。
             </p>
             <p class="project-text langCng" lang="en">
-              TODO: Detailed description of SOBIT-X (English, about 400 characters)
+              　The emergence of VLA (Vision-Language-Action) models and WAM, which generate diverse actions from language instructions, has greatly improved the versatility of robots. However, these models require large amounts of high-quality action data for training, which poses a significant challenge in environments with limited preparation time, such as RoboCup@Home. Therefore, SOBIT-X is working on building a pipeline for foundation models that can accommodate multiple robots with different structures by combining quality evaluation of collected data and inference result evaluation of pre-trained models in a feedback loop. Specifically, we are improving data collection efficiency through comparisons of teleoperation methods and reducing the Sim2Real gap, automating data quality assessment and task success determination using VLM, and enhancing model performance through improved grasping in cluttered environments and leveraging force feedback information. In the future, we aim to apply these advancements to real tasks in RoboCup, such as folding laundry and preparing breakfast.
             </p>
             <ul class="project-links">
-              <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する
-              <li class="langCng" lang="ja"><a href="URL" target="_blank" rel="noopener noreferrer">表示名</a></li>
-              <li class="langCng" lang="en"><a href="URL" target="_blank" rel="noopener noreferrer">Label</a></li>
-              -->
+              <li class="langCng" lang="ja"><a href="https://github.com/TeamSOBITS/sobits_vla_tools.git" target="_blank" rel="noopener noreferrer">GitHub [sobits_vla_tools]</a></li>
+              <li class="langCng" lang="en"><a href="https://github.com/TeamSOBITS/sobits_vla_tools.git" target="_blank" rel="noopener noreferrer">GitHub [sobits_vla_tools]</a></li>
             </ul>
           </div>
 
@@ -300,23 +303,27 @@
           <!-- 概要（100字程度） -->
           <div class="summary-content">
             <p class="langCng" lang="ja">
-              Hactile-Roboticsでは，触覚センシング×ロボティクスにより，食品や生活雑貨などロボットが家庭環境で把持する多様な物体について，触覚情報に基づく適切な把持制御の実現を目指しています．
+              　Hactile Roboticsでは、触覚情報を活用し、物体との接触位置や把持状態の推定、接触時の力変化の解析を通じて、物体の損傷やロボットへの過負荷を防ぐ力制御の実現を目指しています。
             </p>
             <p class="langCng" lang="en">
-              In Hactile-Robotics, we are researching how to achieve appropriate grasping control based on tactile information for a variety of objects that robots can grasp in a home environment, using the combination of tactile sensing and robotics.
+              　In Hactile Robotics, we aim to realize force control that prevents object damage and robot overload by utilizing tactile information to estimate contact positions and grasping states, as well as analyzing force changes during contact.
             </p>
           </div>
           <div class="project-detail">
             <!-- 画像（1〜3枚）: 枚数に応じて <img> を増減する -->
             <div class="project-images">
-              <img class="project-img" src="./img/research/about/about_hactile.png" alt="Hactile-Robotics">
+              <img class="project-img" src="./img/research/hactile.png" alt="Hactile-Robotics">
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
-              TODO: Hactile-Robotics の詳細文（日本語・400字程度）
+              　人間は、多様な感覚受容器を通じて体内外の情報を取得し、姿勢の維持や力の調整、物体の材質や重量の推定などに活用しています。Hactile Roboticsは、感覚情報を活用した情報処理プロセスをロボットのシステムとして実装し、生活環境での協働や多様なタスクへの応用を目指すプロジェクトです。本プロジェクトでは、第一段階として、触覚情報の活用に取り組んでいます。
+              　生活環境では、紙コップのような変形しやすい物体を扱う場面もあります。そのため、接触情報に基づいて対象物の損傷やロボットへの過負荷を防ぐ力制御が求められます。
+              　現在、本プロジェクトでは以下の3つのアプローチを行っています。一つ目は、触覚センサをロボットハンドに実装し、把持時の物体の変形や接触力の変化を可視化・モデル化することです。二つ目は、自作の触覚センサによって接触位置を推定し、把持状態や成功可能性を評価して、リカバリー動作の判断につなげることです。三つ目は、既存ロボットのトルクセンサを活用し、柔軟物体を適切な力で把持する制御手法の実現を目指すことです。
             </p>
             <p class="project-text langCng" lang="en">
-              TODO: Detailed description of Hactile-Robotics (English, about 400 characters)
+              　Humans acquire information from both internal and external environments through various sensory receptors, which they use to maintain posture, adjust force, and estimate the material and weight of objects. Hactile Robotics is a project that aims to implement this sensory information processing in robotic systems for collaboration in living environments and application to diverse tasks. In the first phase of this project, we are focusing on utilizing tactile information.
+              　In living environments, there are situations where robots need to handle deformable objects, such as paper cups. Therefore, force control based on contact information is required to prevent damage to the object and overload on the robot.
+              　Currently, we are pursuing three approaches in this project. The first approach involves implementing tactile sensors on robot hands to visualize and model the deformation of objects and changes in contact forces during grasping. The second approach uses custom-made tactile sensors to estimate contact positions, evaluate grasping states and success probabilities, and inform recovery actions. The third approach aims to utilize existing robot torque sensors to develop control methods for grasping flexible objects with appropriate force.
             </p>
             <ul class="project-links">
               <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する
