@@ -200,16 +200,16 @@
           <!-- 概要（100字程度） -->
           <div class="summary-content">
             <p class="langCng" lang="ja">
-              　Guiderでは、複数のロボットが案内・受付・配膳・会計の役割を分担し、データベースとロボット間通信で情報を共有しながら、多階層の建物の入口から店内の接客までを途切れなく行う案内・接客システムの研究開発を行っています。
+              　GUIDERでは、複数のロボットが連携し、建物の入口での案内から受付・注文、配膳までを一貫して行う接客システムを開発しています。顔認識や音声認識、データベースによる情報共有を活用し、ロボット間で接客を引き継ぐ仕組みの実現を目指しています。
             </p>
             <p class="langCng" lang="en">
-              　In Guider, multiple robots share the roles of guidance, reception, serving, and payment, and share information through a database and inter-robot communication to provide uninterrupted guidance and customer service from the entrance of a multi-story building to the interior of the store.
+              　In Guider, multiple robots collaborate to provide a seamless customer service experience, from guidance at the building entrance to reception, ordering, and serving. Each robot is assigned specific roles, and by sharing customer information, seating details, and order status through a database, the robots can hand off customer service tasks to one another, ensuring continuous service. Additionally, the robots offer guidance systems tailored to various locations within the building, creating a comfortable environment for customers.
             </p>
           </div>
           <div class="project-detail">
             <!-- 画像（1〜3枚）: 枚数に応じて <img> を増減する -->
             <div class="project-images">
-              <img class="project-img" src="./img/research/guider.jpg" alt="SOBITS Guider">
+              <img class="project-img" src="./img/research/guider.png" alt="SOBITS Guider">
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
@@ -341,10 +341,10 @@
           <!-- 概要（100字程度） -->
           <div class="summary-content">
             <p class="langCng" lang="ja">
-              SOBITS World Modelでは、実環境の情報からロボットシミュレーション環境を構築し、Real2Sim2Realによって実世界とシミュレーションをつなぐことで、ロボット開発・検証の効率化を目指しています。
+              　SOBITS World Modelでは、実環境の情報からロボットシミュレーション環境を構築し、Real2Sim2Realによって実世界とシミュレーションをつなぐことで、ロボット開発・検証の効率化を目指しています。
             </p>
             <p class="langCng" lang="en">
-              SOBITS World Model aims to construct a robot simulation environment from real-world information and connect the real world and simulation through Real2Sim2Real, thereby improving the efficiency of robot development and verification.
+              　SOBITS World Model aims to construct a robot simulation environment from real-world information and connect the real world and simulation through Real2Sim2Real, thereby improving the efficiency of robot development and verification.
             </p>
           </div>
           <div class="project-detail">
@@ -354,10 +354,10 @@
             </div>
             <!-- 詳細（400字程度） -->
             <p class="project-text langCng" lang="ja">
-              TODO: SOBITS World Model の詳細文（日本語・400字程度）
+              　RoboCupアリーナ等の実環境は利用時間が限られており、従来の2D地図だけでは高度なタスクアルゴリズムの事前検証やSim-Realギャップの解消が課題としてあります。そこで本プロジェクトでは、ロボットの走行ログ（ROS 2 bag）や撮影動画から、Gazebo用のデジタルツインを自動構築するパイプラインを開発しています。SAM3による家具画像の抽出と3Dアセット生成、深度情報を用いた実寸の自動測定、点群とICPに基づく位置・姿勢推定までを一貫して自動化します。さらに、RGB-D画像からの壁レイアウト再構築に加え、強化学習を用いて家具上に多様な物体を物理的に安定配置することで、家庭環境特有の複雑なシーンを再現します。手作業でのモデリングや採寸・記述を省き、レイアウト変更も自在な環境を整えることで、シミュレーション上でより現実に近い状況を再現していきます。
             </p>
             <p class="project-text langCng" lang="en">
-              TODO: Detailed description of SOBITS World Model (English, about 400 characters)
+              　The real-world environments, such as RoboCup arenas, have limited usage time, and conventional 2D maps pose challenges for pre-verification of advanced task algorithms and addressing the Sim-Real gap. Therefore, in this project, we are developing a pipeline that automatically constructs digital twins for Gazebo from robot driving logs (ROS 2 bag) and captured videos. The process includes extracting furniture images and generating 3D assets using SAM3, automatically measuring actual dimensions using depth information, and estimating position and orientation based on point clouds and ICP. Additionally, we reconstruct wall layouts from RGB-D images and use reinforcement learning to physically place various objects on furniture, recreating complex scenes unique to household environments. By eliminating manual modeling, measurement, and description, and enabling flexible layout changes, we aim to create an environment that closely replicates real-world situations in simulations.
             </p>
             <ul class="project-links">
               <!-- 関連リンク（論文・リポジトリなど）: 下記の2行を1セットとして追加する
