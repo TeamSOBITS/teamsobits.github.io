@@ -1,0 +1,72 @@
+/* faculty.html：教員メッセージ（2人目以降） */
+.faculty-msg {
+  position: relative;
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+  background-color: #000;
+  padding: 0 5% 5% 5%;
+}
+
+.faculty-msg-img {
+  position: relative;
+  width: 50%;
+  left: 5%;
+}
+
+.faculty-msg-img img {
+  display: block;
+  width: 80%;
+  margin: 0 auto;
+  aspect-ratio: 1133 / 598;
+  object-fit: cover;
+  object-position: center 25%;
+  box-shadow: rgb(40, 137, 228) 5px 5px 30px;
+}
+
+.faculty-msg-content {
+  position: relative;
+  width: 50%;
+}
+
+.faculty-msg .main-txt {
+  width: 80%;
+  margin: 0 auto;
+  line-height: 2;
+  font-size: 16px;
+  overflow-wrap: break-all;
+}
+
+.faculty-msg-catch {
+  font-size: 24px;
+  font-weight: bold;
+  letter-spacing: 0.1em;
+  color: #fff;
+  border-left: 6px solid #0078ff;
+  padding-left: 16px;
+  margin: 0 0 24px 0;
+  text-shadow: rgb(7, 15, 87) 1px 0 10px;
+}
+
+.faculty-msg .txt-r {
+  position: relative;
+  display: block;
+  text-align: right;
+}
+
+@media screen and (max-width:1400px) {
+  .faculty-msg {
+    display: block;
+  }
+  .faculty-msg-img,
+  .faculty-msg-content {
+    width: 100%;
+    left: 0;
+  }
+  .faculty-msg-img img {
+    width: 70%;
+  }
+  .faculty-msg .main-txt {
+    margin-top: 50px;
+  }
+}
