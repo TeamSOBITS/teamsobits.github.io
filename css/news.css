@@ -567,3 +567,34 @@ nav ul li a {
 .un:hover {
   text-decoration:underline;
 }
+
+/* 記事内の写真を2列で並べる（news/20260427.html） */
+#news-topic .content .photo-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 2em;
+  align-items: start;
+}
+
+#news-topic .content .photo-grid .photo-wide {
+  grid-column: 1 / -1;
+}
+
+#news-topic .content .photo-grid img {
+  width: 100%;
+  height: auto;
+  left: auto;
+  transform: none;
+}
+
+@media screen and (max-width:768px) {
+  #news-topic .content .photo-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* 記事の文字を大きくする（news/20260427.html） */
+#news-topic .content.large-text p,
+#news-topic .content.large-text li {
+  font-size: 18px;
+}
