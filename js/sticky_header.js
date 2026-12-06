@@ -248,6 +248,73 @@ $(function () {
 
 	}
 
+	/**************************************************
+	 * NEWSボックス：news.html から最新4件を自動取得
+	 * （失敗した場合は index.html に書かれた既存の項目をそのまま表示）
+	 **************************************************/
+	function loadLatestNews() {
+		var $list = $('#news-line-area .news-line');
+		if ($list.length === 0) { return; }
+
+		fetch('./news.html')
+			.then(function (response) {
+				if (!response.ok) { throw new Error('HTTP ' + response.status); }
+				return response.text();
+			})
+			.then(function (text) {
+				var doc = new DOMParser().parseFromString(text, 'text/html');
+				var items = [];
+
+				// 先頭（最新）から4件を取得
+				$(doc).find('.news-area').slice(0, 4).each(function () {
+					var $area = $(this);
+					var date = $area.find('.news-date').text().trim();
+					var jaTitle = $area.find('a.news-title[lang="ja"] p').text().trim();
+					var enTitle = $area.find('a.news-title[lang="en"] p').text().trim();
+					var onclick = $area.find('a.news-title[lang="ja"]').attr('onclick') || '';
+					var m = onclick.match(/moveToPage\('[a-z]+',\s*'([^']+)'\)/);
+					var url = m ? m[1] : '';
+
+					// 必要な情報が欠けている項目は除外
+					if (!date || !jaTitle || !enTitle || !url) { return; }
+					items.push({
+						date: date,
+						datetime: date.replace(/\./g, '-'),
+						jaTitle: jaTitle,
+						enTitle: enTitle,
+						url: url
+					});
+				});
+
+				// 有効な項目がなければ既存の項目を残す
+				if (items.length === 0) { return; }
+
+				// 日本語項目 → 英語項目の順に作成
+				var $newItems = $();
+				['ja', 'en'].forEach(function (lang) {
+					items.forEach(function (item) {
+						var $a = $('<a>').attr('href', item.url)
+							.append($('<time>').attr('datetime', item.datetime).text(item.date))
+							.append(document.createTextNode(lang === 'ja' ? item.jaTitle : item.enTitle));
+						var $li = $('<li class="langCng">').attr('lang', lang).append($a);
+						$newItems = $newItems.add($li);
+					});
+				});
+
+				$list.empty().append($newItems);
+
+				// 新しい項目に言語の表示切り替えを反映
+				if (window.currentLang) { langSet(window.currentLang); }
+			})
+			.catch(function (err) {
+				console.warn('NEWSの取得に失敗したため既存の表示を使用します:', err);
+			});
+	}
+
+	if ($('#news-line-area .news-line').length) {
+		loadLatestNews();
+	}
+
 	// Back-to Top Button
 	$('#page-top-button').on('click', function () {
 		$.smoothScroll({
@@ -295,7 +362,8 @@ $(function () {
    //      選択された言語のみ表示
    // =========================================================
   function langSet(argLang){
-   
+	window.currentLang = argLang; // 現在の言語を保持（動的に追加した要素の表示切替用）
+
 	// --- 切り替え対象のclass一覧を取得 ----------------------
 	var elm = document.getElementsByClassName("langCng");
    
