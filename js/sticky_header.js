@@ -1,4 +1,11 @@
 $(function () {
+	// 結成年（ここだけ変更すればよい）
+	var FOUNDED_YEAR = 2010;
+	$('.since').text('-SINCE-' + FOUNDED_YEAR);
+	$('.years').text(new Date().getFullYear() - FOUNDED_YEAR);
+	$('.founded-year').text(FOUNDED_YEAR);
+	$('.years-since-founded').text(new Date().getFullYear() - FOUNDED_YEAR);
+
 	$('.page-header').each(function () {
 		var $window = $(window),
 			$header = $(this),
@@ -186,7 +193,8 @@ $(function () {
 		$percentNumber.text(180);  // これで代入ができるらしい
 
 		// 角度のアニメーション
-		$({ percent: 100, years: 0 }).delay(0000).animate({ percent: 0, years: 25 }, {
+		var yearsSince = new Date().getFullYear() - FOUNDED_YEAR;
+		$({ percent: 100, years: 0 }).delay(0000).animate({ percent: 0, years: yearsSince }, {
 			duration: 1500,
 			progress: function () {
 				var now = this.percent,
